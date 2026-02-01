@@ -1,0 +1,59 @@
+﻿git : remote: error: GH013: Repository rule 
+violations found for refs/heads/main.       
+ 
+At line:1 char:1
++ git push -u origin main --force 2>&1 | 
+Out-File -FilePath push_error. ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: 
+    (remote: error: ...s/main.        :Str  
+  ing) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommand 
+   Error
+ 
+remote: 
+remote: - GITHUB PUSH PROTECTION        
+remote:   ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓ
+ÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö
+ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+ö        
+remote:     Resolve the following 
+violations before pushing again        
+remote: 
+remote:     - Push cannot contain secrets   
+     
+remote: 
+remote:             
+remote:      (?) Learn how to resolve a 
+blocked push        
+remote:      https://docs.github.com/code-se
+curity/secret-scanning/working-with-secret-s
+canning-and-push-protection/working-with-pus
+h-protection-from-the-command-line#resolving
+-a-blocked-push        
+remote:             
+remote:             
+remote:       ΓÇöΓÇö Mapbox Secret Access 
+Token ΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇ
+öΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇöΓÇö        
+remote:        locations:        
+remote:          - commit: 
+93b8f3787103d9455116af0645bb02820940d19a    
+    
+remote:            path: 
+around-bulsu/app.json:69        
+remote:             
+remote:        (?) To push, remove secret 
+from commit(s) or follow this URL to allow 
+the secret.        
+remote:        https://github.com/charlessku
+l/around/security/secret-scanning/unblock-se
+cret/393ZEW9Fzej0Fa6EQytGVdiD86f        
+remote:             
+remote: 
+remote: 
+To https://github.com/charlesskul/around.git
+ ! [remote rejected] main -> main (push 
+declined due to repository rule violations)
+error: failed to push some refs to 
+'https://github.com/charlesskul/around.git'
